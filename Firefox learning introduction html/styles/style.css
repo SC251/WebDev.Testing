@@ -1,0 +1,64 @@
+/* This is the fancy thing filetype of... css! (for Main.html)*/
+/* paragrafs, headers, lists and text in general */
+
+p {
+  color: #F77F00;
+  font-size: 16px;
+  text-align: center;
+  text-shadow: 1px 1px 1px #6b1414
+}
+
+h1 {
+  color: #F77F00;
+  font-size: 24px;
+  text-align: center;
+  margin: 0px;
+  padding: 20px 0px;
+  text-shadow: 3px 3px 1px #6b1414;
+}
+
+h2, h3, h4, h5, h6 {
+  color: #F77F00;
+  font-size:8px;
+}
+
+li {
+  color: #FCBF49;
+  font-size: 12px;
+  text-align: center;
+  text-shadow: 1px 1px 1px #6b1414
+}
+
+/* styles for typefonts */
+
+.done {
+  color: darkseagreen;
+  text-decoration: line-through solid black 2px;
+}
+
+/* font and structure and umm stuff or smth */
+
+body {
+  width: 720px;
+  margin: 0 auto;
+  background-color: #D62828;
+  padding: 0px 20px 20px 20px;
+  border: 3px solid #FCBF49;
+}
+
+html {
+
+  /* px means "pixels". The base font size is now 10 pixels high */
+  font-size: 24px;
+  /* Replace PLACEHOLDER with the font-family property value you got from Google Fonts */
+  font-family: "Google Sans Code", monospace;
+
+  /* This is the background color of the page. */
+  background-color: #003049;
+}
+img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+}
+
